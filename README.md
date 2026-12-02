@@ -6,6 +6,7 @@
 | ------- |
 | [0242-valid-anagram](https://github.com/AayuNVShah/LeetCodes/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/AayuNVShah/LeetCodes/tree/master/0451-sort-characters-by-frequency) |
+| [1202-smallest-string-with-swaps](https://github.com/AayuNVShah/LeetCodes/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/AayuNVShah/LeetCodes/tree/master/1331-rank-transform-of-an-array) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/AayuNVShah/LeetCodes/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3731-find-missing-elements](https://github.com/AayuNVShah/LeetCodes/tree/master/3731-find-missing-elements) |
@@ -16,12 +17,14 @@
 | [0242-valid-anagram](https://github.com/AayuNVShah/LeetCodes/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/AayuNVShah/LeetCodes/tree/master/0451-sort-characters-by-frequency) |
 | [0678-valid-parenthesis-string](https://github.com/AayuNVShah/LeetCodes/tree/master/0678-valid-parenthesis-string) |
+| [1202-smallest-string-with-swaps](https://github.com/AayuNVShah/LeetCodes/tree/master/1202-smallest-string-with-swaps) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/AayuNVShah/LeetCodes/tree/master/3501-maximize-active-section-with-trade-ii) |
 ## Sorting
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/AayuNVShah/LeetCodes/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/AayuNVShah/LeetCodes/tree/master/0451-sort-characters-by-frequency) |
+| [1202-smallest-string-with-swaps](https://github.com/AayuNVShah/LeetCodes/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/AayuNVShah/LeetCodes/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AayuNVShah/LeetCodes/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3536-maximum-product-of-two-digits](https://github.com/AayuNVShah/LeetCodes/tree/master/3536-maximum-product-of-two-digits) |
@@ -50,11 +53,13 @@
 | ------- |
 | [0226-invert-binary-tree](https://github.com/AayuNVShah/LeetCodes/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/AayuNVShah/LeetCodes/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/AayuNVShah/LeetCodes/tree/master/1202-smallest-string-with-swaps) |
 | [3310-remove-methods-from-project](https://github.com/AayuNVShah/LeetCodes/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0226-invert-binary-tree](https://github.com/AayuNVShah/LeetCodes/tree/master/0226-invert-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/AayuNVShah/LeetCodes/tree/master/1202-smallest-string-with-swaps) |
 | [3310-remove-methods-from-project](https://github.com/AayuNVShah/LeetCodes/tree/master/3310-remove-methods-from-project) |
 ## Binary Tree
 |  |
@@ -70,6 +75,7 @@
 | [0189-rotate-array](https://github.com/AayuNVShah/LeetCodes/tree/master/0189-rotate-array) |
 | [0486-predict-the-winner](https://github.com/AayuNVShah/LeetCodes/tree/master/0486-predict-the-winner) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AayuNVShah/LeetCodes/tree/master/0540-single-element-in-a-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/AayuNVShah/LeetCodes/tree/master/1202-smallest-string-with-swaps) |
 | [1331-rank-transform-of-an-array](https://github.com/AayuNVShah/LeetCodes/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AayuNVShah/LeetCodes/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1872-stone-game-viii](https://github.com/AayuNVShah/LeetCodes/tree/master/1872-stone-game-viii) |
@@ -168,4 +174,8 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/AayuNVShah/LeetCodes/tree/master/3934-smallest-unique-subarray) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AayuNVShah/LeetCodes/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
