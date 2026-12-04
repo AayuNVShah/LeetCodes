@@ -19,6 +19,7 @@
 | [0678-valid-parenthesis-string](https://github.com/AayuNVShah/LeetCodes/tree/master/0678-valid-parenthesis-string) |
 | [1202-smallest-string-with-swaps](https://github.com/AayuNVShah/LeetCodes/tree/master/1202-smallest-string-with-swaps) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/AayuNVShah/LeetCodes/tree/master/3501-maximize-active-section-with-trade-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AayuNVShah/LeetCodes/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
@@ -113,6 +114,7 @@
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/AayuNVShah/LeetCodes/tree/master/0189-rotate-array) |
+| [3884-first-matching-character-from-both-ends](https://github.com/AayuNVShah/LeetCodes/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
